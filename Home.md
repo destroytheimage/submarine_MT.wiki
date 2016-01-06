@@ -40,6 +40,7 @@
 **AK** arina krasakova
 **NK** nadie smith
 **AB** alena barsukova
+**LK** lyudmila korotina
 
 перевод осуществляется по оригиналу
 https://yadi.sk/i/MWYdQtCqk7BHd
